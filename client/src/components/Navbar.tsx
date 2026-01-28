@@ -9,6 +9,7 @@ import { Role } from '../types/Auth'
 
 function Navbar() {
   const { logInData } = useContext(AuthenticationContext)
+  // Minor change: whitespace added to trigger a new commit
   return (
     <nav className="flex justify-between items-center font-noto px-36 py-3 shadow-sm">
       <div>
@@ -27,7 +28,7 @@ function Navbar() {
           </li>
           <li>
             <a
-              href="https://github.com/Ktn-mariam/FarmFresh-Finder"
+              href="https://github.com/kishore-17022007"
               target="_blank"
               rel="noreferrer"
             >
@@ -36,7 +37,7 @@ function Navbar() {
           </li>
           <li>
             <a
-              href="https://www.linkedin.com/in/mariamkhatoon/"
+              href="www.linkedin.com/in/kishore-s1702007"
               target="_blank"
               rel="noreferrer"
             >
